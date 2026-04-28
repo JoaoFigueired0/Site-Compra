@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --body-color: #1B2D41;
+    --card-color: #E8EDEE;
+    --text-color: #000000;
+}
+
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--body-color);
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+#root {
+    height: 100vh;
+    justify-content: center;
+    align-content: center;
+}
+
+::placeholder {
+    font-size: 12px;
+    justify-content: center;
+}
+
+.cardMovidoEsquerda {
+    transform: translateX(-280px);
+    transition: transform 0.5s ease-in-out;
+    color: var(--text-color);
+}
+
+.cardMovidoDireita {
+    transform: translateX(20px);
+    transition: transform 0.5s ease-in-out
+}
+
+input {
+    border: none;
+}
+
+a {
+    font-size: 12px;
+    text-decoration: none;
+    color: var(--text-color);
+    justify-content: center;    
+    align-items: center;
+}
